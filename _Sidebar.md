@@ -1,7 +1,6 @@
 ## [Home](https://github.com/nomrand/thai/wiki)
 
-### RaspberryPi
-- [QR-Code](https://github.com/nomrand/thai/wiki/IoT_RaspberryPi)
+- [RaspberryPi](https://github.com/nomrand/thai/wiki/RaspberryPi)
 
 ### IoT
 
