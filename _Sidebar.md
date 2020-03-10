@@ -1,5 +1,6 @@
 ## [Home](https://github.com/nomrand/thai/wiki)
 
-### Support
+### IoT
 
-- [bookmarklet](https://github.com/nomrand/thai/wiki/Support--bookmarklet)
+- [OpenCV](https://github.com/nomrand/thai/wiki/IoT--OpenCV)
+  - [QR-Code](https://github.com/nomrand/thai/wiki/IoT--OpenCV--QR-Code)
