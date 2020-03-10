@@ -1,1 +1,1 @@
-Welcome to the thai wiki!
+[IoT](IoT)
