@@ -5,7 +5,8 @@
 # Install OpenCV
 ### RaspberryPi4 (& zero) + Raspbian buster
 [Follow this website](https://www.pyimagesearch.com/2019/09/16/install-opencv-4-on-raspberry-pi-4-and-raspbian-buster/)
-    Step #2
+
+    #### Step #2
     sudo apt-get update && sudo apt-get upgrade
 
     sudo apt-get install build-essential cmake pkg-config
@@ -26,9 +27,9 @@
 
     sudo apt-get install python3-dev
 
-    Step #3
+    #### Step #3
     ....
-    Step #4a
+    #### Step #4a
     ....
 
 
