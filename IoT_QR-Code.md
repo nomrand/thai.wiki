@@ -1,4 +1,4 @@
-# OpenCV (Only for ver4.0)
+OpenCV must be ver4.0 or more
 
     qrDecoder = cv2.QRCodeDetector()
     # Detect and decode the qrcode
