@@ -44,3 +44,9 @@ If error occurred in making environment...
 If can't use Webcam... 
 
     sudo apt-get install fswebcam
+
+
+If always you want to use the environment created...
+( nano ~/.bashrc )
+
+    workon cv
