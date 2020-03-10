@@ -2,5 +2,5 @@
 
 ### IoT
 
-- [OpenCV](https://github.com/nomrand/thai/wiki/IoT--OpenCV)
-  - [QR-Code](https://github.com/nomrand/thai/wiki/IoT--OpenCV--QR-Code)
+- [OpenCV](https://github.com/nomrand/thai/wiki/IoT_OpenCV)
+  - [QR-Code](https://github.com/nomrand/thai/wiki/IoT_OpenCV_QR-Code)
