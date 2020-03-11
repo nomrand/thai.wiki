@@ -1,6 +1,7 @@
 ## [Home](https://github.com/nomrand/thai/wiki)
 
 - [RaspberryPi](https://github.com/nomrand/thai/wiki/RaspberryPi)
+  - [Sound](https://github.com/nomrand/thai/wiki/RaspberryPi_Sound)
 
 ### IoT
 
