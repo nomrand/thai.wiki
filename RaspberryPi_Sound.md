@@ -7,7 +7,7 @@
     $ speaker-test -t sine -f 800
 
 # Text To Speech (TTS)
-## Festival
+## Festival  (This is succeeded only RPi4)
 ### install
 
     sudo apt-get install festival
