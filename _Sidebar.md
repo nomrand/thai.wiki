@@ -7,3 +7,4 @@
 
 - [Environment](https://github.com/nomrand/thai/wiki/IoT_Environment)
 - [QR-Code](https://github.com/nomrand/thai/wiki/IoT_QR-Code)
+- [Color Detection](https://github.com/nomrand/thai/wiki/IoT_Color-Detection)
