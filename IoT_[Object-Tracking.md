@@ -16,3 +16,8 @@
 ### Track (execute each frame)
 
     (success, box) = tracker.update(frame)
+
+
+### Select Bounding Box manually
+
+    initBB = cv2.selectROI("Frame", frame, fromCenter=False, showCrosshair=True)
