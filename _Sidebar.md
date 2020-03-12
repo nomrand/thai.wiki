@@ -8,4 +8,5 @@
 - [Environment](https://github.com/nomrand/thai/wiki/IoT_Environment)
 - [QR-Code](https://github.com/nomrand/thai/wiki/IoT_QR-Code)
 - [Color Detection](https://github.com/nomrand/thai/wiki/IoT_Color-Detection)
-- [Object Tracking](https://github.com/nomrand/thai/wiki/IoT_[Object-Tracking)
+- [Object Tracking](https://github.com/nomrand/thai/wiki/IoT_Object-Tracking)
+- [Face Detection](https://github.com/nomrand/thai/wiki/IoT_Face-Detection)
