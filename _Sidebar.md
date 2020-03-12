@@ -10,3 +10,4 @@
 - [Color Detection](https://github.com/nomrand/thai/wiki/IoT_Color-Detection)
 - [Object Tracking](https://github.com/nomrand/thai/wiki/IoT_Object-Tracking)
 - [Face Detection](https://github.com/nomrand/thai/wiki/IoT_Face-Detection)
+- [Background Difference](https://github.com/nomrand/thai/wiki/IoT_Background-Difference)
