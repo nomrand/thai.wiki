@@ -11,3 +11,5 @@
 - [Object Tracking](https://github.com/nomrand/thai/wiki/IoT_Object-Tracking)
 - [Face Detection](https://github.com/nomrand/thai/wiki/IoT_Face-Detection)
 - [Background Difference](https://github.com/nomrand/thai/wiki/IoT_Background-Difference)
+
+- [OCR](https://github.com/nomrand/thai/wiki/IoT_OCR)
